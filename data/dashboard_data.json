@@ -7,7 +7,7 @@
     "scale_max": 100,
     "target_ceiling": 95
   },
-  "updated": "2026-12-16T03:38:44",
+  "updated": "2026-12-16T09:11:05",
   "records": [
     {
       "date": "2025-12-16",
@@ -2263,7 +2263,7 @@
     },
     {
       "date": "2026-05-30",
-      "buzz_index": 45.9,
+      "buzz_index": 45.8,
       "close": null,
       "log_close": null,
       "open": null,
@@ -2331,7 +2331,7 @@
     },
     {
       "date": "2026-06-04",
-      "buzz_index": 43.9,
+      "buzz_index": 43.8,
       "close": 1.673,
       "log_close": 0.5146,
       "open": 1.679,
@@ -2481,7 +2481,7 @@
     },
     {
       "date": "2026-06-15",
-      "buzz_index": 62.8,
+      "buzz_index": 62.7,
       "close": 1.677,
       "log_close": 0.517,
       "open": 1.65,
@@ -2495,7 +2495,7 @@
     },
     {
       "date": "2026-06-16",
-      "buzz_index": 62.3,
+      "buzz_index": 62.2,
       "close": 1.692,
       "log_close": 0.5259,
       "open": 1.682,
@@ -2509,7 +2509,7 @@
     },
     {
       "date": "2026-06-17",
-      "buzz_index": 61.8,
+      "buzz_index": 61.7,
       "close": 1.698,
       "log_close": 0.5295,
       "open": 1.671,
@@ -2618,7 +2618,7 @@
     },
     {
       "date": "2026-06-25",
-      "buzz_index": 57.3,
+      "buzz_index": 57.2,
       "close": 1.657,
       "log_close": 0.505,
       "open": 1.658,
@@ -2632,7 +2632,7 @@
     },
     {
       "date": "2026-06-26",
-      "buzz_index": 64.1,
+      "buzz_index": 64.0,
       "close": 1.609,
       "log_close": 0.4756,
       "open": 1.6,
@@ -2672,7 +2672,7 @@
     },
     {
       "date": "2026-06-29",
-      "buzz_index": 62.2,
+      "buzz_index": 62.1,
       "close": 1.63,
       "log_close": 0.4886,
       "open": 1.61,
@@ -2700,7 +2700,7 @@
     },
     {
       "date": "2026-07-01",
-      "buzz_index": 67.9,
+      "buzz_index": 67.8,
       "close": 1.652,
       "log_close": 0.502,
       "open": 1.666,
@@ -2728,7 +2728,7 @@
     },
     {
       "date": "2026-07-03",
-      "buzz_index": 66.7,
+      "buzz_index": 66.6,
       "close": 1.622,
       "log_close": 0.4837,
       "open": 1.605,
@@ -2851,7 +2851,7 @@
     },
     {
       "date": "2026-07-12",
-      "buzz_index": 65.9,
+      "buzz_index": 65.8,
       "close": null,
       "log_close": null,
       "open": null,
@@ -2934,7 +2934,7 @@
     },
     {
       "date": "2026-07-18",
-      "buzz_index": 77.5,
+      "buzz_index": 77.4,
       "close": null,
       "log_close": null,
       "open": null,
@@ -2960,7 +2960,7 @@
     },
     {
       "date": "2026-07-20",
-      "buzz_index": 76.3,
+      "buzz_index": 76.2,
       "close": 1.551,
       "log_close": 0.4389,
       "open": 1.562,
@@ -2988,7 +2988,7 @@
     },
     {
       "date": "2026-07-22",
-      "buzz_index": 75.1,
+      "buzz_index": 75.0,
       "close": 1.587,
       "log_close": 0.4618,
       "open": 1.59,
@@ -3030,7 +3030,7 @@
     },
     {
       "date": "2026-07-25",
-      "buzz_index": 73.5,
+      "buzz_index": 73.4,
       "close": null,
       "log_close": null,
       "open": null,
@@ -3194,7 +3194,7 @@
     },
     {
       "date": "2026-08-06",
-      "buzz_index": 87.1,
+      "buzz_index": 87.0,
       "close": 1.67,
       "log_close": 0.5128,
       "open": 1.669,
@@ -3208,7 +3208,7 @@
     },
     {
       "date": "2026-08-07",
-      "buzz_index": 87.2,
+      "buzz_index": 87.1,
       "close": 1.687,
       "log_close": 0.523,
       "open": 1.667,
@@ -3222,7 +3222,7 @@
     },
     {
       "date": "2026-08-08",
-      "buzz_index": 87.2,
+      "buzz_index": 87.1,
       "close": null,
       "log_close": null,
       "open": null,
@@ -3248,7 +3248,7 @@
     },
     {
       "date": "2026-08-10",
-      "buzz_index": 86.5,
+      "buzz_index": 86.4,
       "close": 1.684,
       "log_close": 0.5212,
       "open": 1.7,
@@ -3318,7 +3318,7 @@
     },
     {
       "date": "2026-08-15",
-      "buzz_index": 86.1,
+      "buzz_index": 86.0,
       "close": null,
       "log_close": null,
       "open": null,
@@ -3372,7 +3372,7 @@
     },
     {
       "date": "2026-08-19",
-      "buzz_index": 86.5,
+      "buzz_index": 86.4,
       "close": 1.639,
       "log_close": 0.4941,
       "open": 1.65,
@@ -3482,7 +3482,7 @@
     },
     {
       "date": "2026-08-27",
-      "buzz_index": 87.5,
+      "buzz_index": 87.4,
       "close": 1.663,
       "log_close": 0.5086,
       "open": 1.665,
@@ -3510,7 +3510,7 @@
     },
     {
       "date": "2026-08-29",
-      "buzz_index": 86.8,
+      "buzz_index": 86.7,
       "close": null,
       "log_close": null,
       "open": null,
@@ -3564,7 +3564,7 @@
     },
     {
       "date": "2026-09-02",
-      "buzz_index": 86.8,
+      "buzz_index": 86.7,
       "close": 1.634,
       "log_close": 0.491,
       "open": 1.64,
@@ -3578,7 +3578,7 @@
     },
     {
       "date": "2026-09-03",
-      "buzz_index": 87.4,
+      "buzz_index": 87.3,
       "close": 1.636,
       "log_close": 0.4923,
       "open": 1.64,
@@ -3632,7 +3632,7 @@
     },
     {
       "date": "2026-09-07",
-      "buzz_index": 86.8,
+      "buzz_index": 86.7,
       "close": 1.668,
       "log_close": 0.5116,
       "open": 1.668,
@@ -3646,7 +3646,7 @@
     },
     {
       "date": "2026-09-08",
-      "buzz_index": 86.7,
+      "buzz_index": 86.6,
       "close": 1.663,
       "log_close": 0.5086,
       "open": 1.67,
@@ -3660,7 +3660,7 @@
     },
     {
       "date": "2026-09-09",
-      "buzz_index": 86.6,
+      "buzz_index": 86.5,
       "close": 1.662,
       "log_close": 0.508,
       "open": 1.661,
@@ -3674,7 +3674,7 @@
     },
     {
       "date": "2026-09-10",
-      "buzz_index": 87.0,
+      "buzz_index": 86.9,
       "close": 1.65,
       "log_close": 0.5008,
       "open": 1.65,
@@ -3688,7 +3688,7 @@
     },
     {
       "date": "2026-09-11",
-      "buzz_index": 87.3,
+      "buzz_index": 87.2,
       "close": 1.638,
       "log_close": 0.4935,
       "open": 1.632,
@@ -3784,7 +3784,7 @@
     },
     {
       "date": "2026-09-18",
-      "buzz_index": 88.6,
+      "buzz_index": 88.5,
       "close": 1.678,
       "log_close": 0.5176,
       "open": 1.659,
@@ -3824,7 +3824,7 @@
     },
     {
       "date": "2026-09-21",
-      "buzz_index": 87.5,
+      "buzz_index": 87.4,
       "close": 1.687,
       "log_close": 0.523,
       "open": 1.691,
@@ -3838,7 +3838,7 @@
     },
     {
       "date": "2026-09-22",
-      "buzz_index": 87.7,
+      "buzz_index": 87.6,
       "close": 1.714,
       "log_close": 0.5388,
       "open": 1.704,
@@ -3974,7 +3974,7 @@
     },
     {
       "date": "2026-10-02",
-      "buzz_index": 85.6,
+      "buzz_index": 85.5,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4093,7 +4093,7 @@
     },
     {
       "date": "2026-10-11",
-      "buzz_index": 88.5,
+      "buzz_index": 88.4,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4134,7 +4134,7 @@
     },
     {
       "date": "2026-10-14",
-      "buzz_index": 87.9,
+      "buzz_index": 87.8,
       "close": 1.767,
       "log_close": 0.5693,
       "open": 1.77,
@@ -4148,7 +4148,7 @@
     },
     {
       "date": "2026-10-15",
-      "buzz_index": 88.8,
+      "buzz_index": 88.7,
       "close": 1.711,
       "log_close": 0.5371,
       "open": 1.715,
@@ -4230,7 +4230,7 @@
     },
     {
       "date": "2026-10-21",
-      "buzz_index": 89.8,
+      "buzz_index": 89.7,
       "close": 1.712,
       "log_close": 0.5377,
       "open": 1.725,
@@ -4244,7 +4244,7 @@
     },
     {
       "date": "2026-10-22",
-      "buzz_index": 89.9,
+      "buzz_index": 89.8,
       "close": 1.682,
       "log_close": 0.52,
       "open": 1.71,
@@ -4326,7 +4326,7 @@
     },
     {
       "date": "2026-10-28",
-      "buzz_index": 89.0,
+      "buzz_index": 88.9,
       "close": 1.708,
       "log_close": 0.5353,
       "open": 1.691,
@@ -4340,7 +4340,7 @@
     },
     {
       "date": "2026-10-29",
-      "buzz_index": 88.8,
+      "buzz_index": 88.7,
       "close": 1.69,
       "log_close": 0.5247,
       "open": 1.682,
@@ -4368,7 +4368,7 @@
     },
     {
       "date": "2026-10-31",
-      "buzz_index": 89.0,
+      "buzz_index": 88.9,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4381,7 +4381,7 @@
     },
     {
       "date": "2026-11-01",
-      "buzz_index": 88.5,
+      "buzz_index": 88.4,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4464,7 +4464,7 @@
     },
     {
       "date": "2026-11-07",
-      "buzz_index": 95.0,
+      "buzz_index": 94.9,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4477,7 +4477,7 @@
     },
     {
       "date": "2026-11-08",
-      "buzz_index": 94.8,
+      "buzz_index": 94.7,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4696,7 +4696,7 @@
     },
     {
       "date": "2026-11-24",
-      "buzz_index": 91.1,
+      "buzz_index": 91.0,
       "close": 1.56,
       "log_close": 0.4447,
       "open": 1.565,
@@ -4710,7 +4710,7 @@
     },
     {
       "date": "2026-11-25",
-      "buzz_index": 91.3,
+      "buzz_index": 91.2,
       "close": 1.496,
       "log_close": 0.4028,
       "open": 1.516,
@@ -4752,7 +4752,7 @@
     },
     {
       "date": "2026-11-28",
-      "buzz_index": 92.2,
+      "buzz_index": 92.1,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4957,7 +4957,7 @@
     },
     {
       "date": "2026-12-13",
-      "buzz_index": 95.3,
+      "buzz_index": 95.4,
       "close": null,
       "log_close": null,
       "open": null,
@@ -4970,7 +4970,7 @@
     },
     {
       "date": "2026-12-14",
-      "buzz_index": 94.8,
+      "buzz_index": 94.9,
       "close": 1.542,
       "log_close": 0.4331,
       "open": 1.54,
@@ -4984,7 +4984,7 @@
     },
     {
       "date": "2026-12-15",
-      "buzz_index": 94.3,
+      "buzz_index": 94.4,
       "close": 1.54,
       "log_close": 0.4318,
       "open": 1.524,
@@ -4998,7 +4998,7 @@
     },
     {
       "date": "2026-12-16",
-      "buzz_index": 93.7,
+      "buzz_index": 93.8,
       "close": null,
       "log_close": null,
       "open": null,
@@ -5010,5 +5010,5 @@
       "slope_full": -0.002
     }
   ],
-  "posts_count": 59784
+  "posts_count": 59935
 }
